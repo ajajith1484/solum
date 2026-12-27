@@ -1,0 +1,860 @@
+{
+ "projects": [
+  {
+   "slug": "ashcombe",
+   "title": "Ashcombe",
+   "year": "2026",
+   "image": "/img/ReRAjjdPaTldIT0v6Z2wlJw3xs.jpg",
+   "categories": [
+    "Architecture",
+    "Interior Design"
+   ],
+   "overview": "Ashcombe Developments approached Solum with an ambitious brief: transform an underused commercial site into a landmark mixed-use tower that would anchor the surrounding district.",
+   "client": "Ashcombe Developments",
+   "type": "Commercial / Architecture & Interior Design",
+   "duration": "18 months",
+   "challenge": [
+    "The site sat at a dense intersection with strict height, zoning, and daylight-access regulations, all while Ashcombe wanted a design bold enough to stand out on the skyline.",
+    "Early feasibility studies revealed that a conventional tower footprint would fail to meet both the client's ambition and local planning constraints. We needed a structural form that satisfied regulatory limits while still delivering a distinct architectural identity, without inflating cost or construction time."
+   ],
+   "solution": [
+    "Our team developed a tapered massing strategy, narrowing the tower's profile as it rises to preserve sightlines and daylight access for neighboring buildings, while creating a striking, faceted silhouette that became the project's signature.",
+    "Inside, we carried the same logic through the interiors, open, light-filled floor plates on the lower levels for retail and communal space, transitioning to more refined, private layouts in the upper office floors. The result is a building that reads as a single continuous idea from exterior form to interior detail, delivered on time and within Ashcombe's original budget."
+   ],
+   "solutionLabel": "The solution",
+   "gallery": [
+    [
+     "/img/EXl0JlTzJS9twKITYYw0f2i3fsY.jpg",
+     "/img/rIjy0DwlLemTQ2s2BTHaMSII2Fg.jpg",
+     "/video/9d6ZGwb1lsS4GB9UGou9eYbUENA.mp4"
+    ],
+    [
+     "/img/5LwCzaECr5vzTX7EJZgY8kNQZI.jpg",
+     "/img/qLaO6InBkLEWKAxmEPQCk0CGqU.jpg"
+    ],
+    [
+     "/video/Ea49xx0okM3mpH0Zek5ykXhXWE.mp4"
+    ]
+   ]
+  },
+  {
+   "slug": "harbor",
+   "title": "Harbor",
+   "year": "2025",
+   "image": "/img/QWUNyf6ywdFIrc0lQ1rIcmiAA3E.jpg",
+   "categories": [
+    "Renovation",
+    "Consulting"
+   ],
+   "overview": "Civic Works commissioned Solum to transform an underused waterfront depot into a public exchange for learning, making, and everyday gathering.",
+   "client": "Civic Works",
+   "type": "Civic Architecture & Public Realm",
+   "duration": "24 months",
+   "challenge": [
+    "The existing structure had strong industrial character but poor daylight, fragmented access, and no legible connection to the promenade beyond it.",
+    "The project had to preserve the memory of the depot without turning it into a museum piece. We also needed to create a flexible civic interior that could support workshops, exhibitions, and informal events while remaining open and welcoming throughout the day."
+   ],
+   "solution": [
+    "We opened the building with a new central passage, turning the old loading route into a generous civic spine that links the street to the water.",
+    "Large roof lights bring an even wash of daylight into the deepest parts of the plan, while a family of timber screens creates smaller rooms without closing them off. Outside, new seating terraces and planted edges make the waterfront feel occupied long after the building closes."
+   ],
+   "solutionLabel": "The solution",
+   "gallery": [
+    [
+     "/img/n924SXojkquFzzmIusoSI8Fun8.jpg"
+    ],
+    [
+     "/img/r0XAYsuCqqTp8nwOtwwll0uJGfE.jpg",
+     "/img/0Upyg6zFm0aZOsQ2CReHPBkkDxo.jpg"
+    ],
+    [
+     "/video/Ea49xx0okM3mpH0Zek5ykXhXWE.mp4"
+    ]
+   ]
+  },
+  {
+   "slug": "vantage",
+   "title": "Vantage",
+   "year": "2024",
+   "image": "/img/HnCFb7sh2TbmV97IFt7bFnuAIiY.jpg",
+   "categories": [
+    "Architecture",
+    "Renovation"
+   ],
+   "overview": "Vantage Collective needed a new headquarters that could support focused work, spontaneous exchange, and a growing team without feeling like a conventional office.",
+   "client": "Vantage Collective",
+   "type": "Workplace Architecture & Brand Environment",
+   "duration": "16 months",
+   "challenge": [
+    "The existing floor plate was deep and repetitive, with a low ceiling and very little visual connection between teams or shared spaces.",
+    "The brief asked for more than a cosmetic refresh. We had to change how the workplace worked, making movement between teams feel natural while giving people enough acoustic and visual privacy to concentrate. The new identity also needed to feel specific without becoming overly branded."
+   ],
+   "solution": [
+    "We introduced a bright internal street that organizes the plan, with a sequence of shared rooms, quiet niches, and planted thresholds branching from it.",
+    "The material system is deliberately simple: warm timber, mineral surfaces, and a small set of deep green accents drawn from the company’s existing identity. The result is flexible enough to evolve, but distinct enough to make the workplace feel like a place rather than a template."
+   ],
+   "solutionLabel": "The solution",
+   "gallery": [
+    [
+     "/img/HnCFb7sh2TbmV97IFt7bFnuAIiY.jpg",
+     "/img/5nXZWccJHiHPzAt6F2Ds89iph34.jpg"
+    ],
+    [
+     "/img/5TKtF9HKCLTchIX2DL3dNv7coLk.jpg",
+     "/img/r0XAYsuCqqTp8nwOtwwll0uJGfE.jpg"
+    ],
+    [
+     "/img/UKC8kxZVGMMIdxNU9na7QFwZDg.jpg"
+    ]
+   ]
+  },
+  {
+   "slug": "fieldstone",
+   "title": "Fieldstone",
+   "year": "2025",
+   "image": "/img/UhvafgMNbhkmp1QLGZgy8SC77U.jpg",
+   "categories": [
+    "Architecture",
+    "Interior Design"
+   ],
+   "overview": "Fieldstone Living asked Solum to turn a compact hillside plot into a calm, light-filled home that could feel expansive without becoming visually loud.",
+   "client": "Fieldstone Living",
+   "type": "Residential Architecture & Interior Design",
+   "duration": "14 months",
+   "challenge": [
+    "The narrow site left little room for conventional circulation, while the client wanted generous shared spaces and a clear relationship to the surrounding landscape.",
+    "The first studies revealed that a typical central corridor would consume too much of the footprint and disconnect the rooms from the garden. We needed to make every threshold work harder, allowing movement, daylight, and views to overlap without making the house feel exposed."
+   ],
+   "solution": [
+    "We organized the house around a sequence of courtyards, using the plan itself to pull daylight deep into the interior and make the garden part of daily life.",
+    "A restrained palette of pale oak, limewash, and textured stone keeps the spaces quiet, while built-in storage and carefully placed openings remove visual noise. The final home feels larger than its footprint, with each room opening onto a different pocket of green."
+   ],
+   "solutionLabel": "The solution",
+   "gallery": [
+    [
+     "/img/kuO5aZj1KFfdNqiJiS7wQXSs58.jpg",
+     "/img/gLiZDpkgHNhQsG7pENCzmaxK0.jpg"
+    ],
+    [
+     "/img/0IWZXpKD4jziGT5p9qyiAkWXD4E.jpg",
+     "/img/dYZineNyroXVOiasXVd28Bgc3Nk.jpg"
+    ],
+    [
+     "/video/Ea49xx0okM3mpH0Zek5ykXhXWE.mp4"
+    ]
+   ]
+  },
+  {
+   "slug": "morrow",
+   "title": "Morrow",
+   "year": "2024",
+   "image": "/img/QvtWuV8O35XuX9Oyg9dEyiGFw.jpg",
+   "categories": [
+    "Renovation",
+    "Consulting"
+   ],
+   "overview": "Morrow Estates came to Solum with a simple ambition: create a home that could sit lightly on a wooded site and make the changing seasons part of the architecture.",
+   "client": "Morrow Estates",
+   "type": "Residential Architecture & Landscape Design",
+   "duration": "11 months",
+   "challenge": [
+    "The steep terrain offered remarkable views but made a conventional footprint costly, inaccessible, and disconnected from the ground around it.",
+    "Rather than flatten the site, we treated the slope as the project’s primary organizer. The challenge was to make the house easy to move through while keeping its impact on the existing canopy as low as possible, both during construction and over time."
+   ],
+   "solution": [
+    "A stepped sequence of pavilions follows the contour, creating a home that appears to settle into the hillside instead of sitting on top of it.",
+    "Each volume has a distinct rhythm of light and enclosure, from the sheltered entry to the fully glazed living room at the lower terrace. A continuous timber canopy ties the pieces together and gives the house a recognizable silhouette from the approach road."
+   ],
+   "solutionLabel": "The solution",
+   "gallery": [
+    [
+     "/img/gLiZDpkgHNhQsG7pENCzmaxK0.jpg",
+     "/img/NR12KUs8IdJwkUz5AVqtiCAarM.jpg",
+     "/video/9d6ZGwb1lsS4GB9UGou9eYbUENA.mp4"
+    ],
+    [
+     "/img/543JurXruSSi37eJtGcL4geY84.jpg",
+     "/img/DV2qDINwgyr4ciDHtdn1I9re9HQ.jpg"
+    ],
+    [
+     "/video/Ea49xx0okM3mpH0Zek5ykXhXWE.mp4"
+    ]
+   ]
+  },
+  {
+   "slug": "tidewell",
+   "title": "Tidewell",
+   "year": "2023",
+   "image": "/img/9BNOtjCIa4bJvjqH5g6YPRYhUs.jpg",
+   "categories": [
+    "Interior Design"
+   ],
+   "overview": "Tidewell Partners asked Solum to give a disused industrial hall a second life as a market for independent food, craft, and local culture.",
+   "client": "Tidewell Partners",
+   "type": "Retail Architecture & Interior Design",
+   "duration": "20 months",
+   "challenge": [
+    "The hall had generous volume but no clear address, no comfortable route through it, and a patchwork of later additions that obscured its original structure.",
+    "The project needed to feel energetic without becoming noisy. We wanted to preserve the hall’s roughness while making it comfortable for long visits, clear for first-time visitors, and adaptable as tenants and uses change over time."
+   ],
+   "solution": [
+    "We cleared the plan back to its structural frame and inserted a continuous market loop that lets visitors discover the building gradually.",
+    "A restrained family of counters, canopies, and signs gives each vendor a distinct presence while keeping the overall room coherent. New openings at either end pull the surrounding streets into the hall, turning the market into a daily route rather than a destination used only on weekends."
+   ],
+   "solutionLabel": "The solution",
+   "gallery": [
+    [
+     "/img/ksMcqJPFsUgoZ2nRW0y0MQRfU8.jpg",
+     "/img/5TKtF9HKCLTchIX2DL3dNv7coLk.jpg"
+    ],
+    [
+     "/img/n924SXojkquFzzmIusoSI8Fun8.jpg",
+     "/img/0Upyg6zFm0aZOsQ2CReHPBkkDxo.jpg"
+    ],
+    [
+     "/img/5LwCzaECr5vzTX7EJZgY8kNQZI.jpg"
+    ]
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "slug": "the-materials-that-make-a-room-feel-quiet",
+   "title": "The Materials That Make a Room Feel Quiet",
+   "description": "A thoughtful interior is shaped by the way materials absorb sound, hold light, and make everyday life feel more grounded at Solum.",
+   "date": "Aug 29, 2026",
+   "time": "6 min read",
+   "category": "Materials",
+   "card": "/img/S3UG3AqecYSLBG7F1WCRgZ3X7kU.jpg",
+   "image": "/img/8G1O7EiFunUoPTFXR1xgMkvsdVE.jpg",
+   "body": [
+    {
+     "tag": "p",
+     "text": "Some rooms feel calm before you can explain why. There is no single piece of furniture responsible for it, and usually no dramatic gesture. The feeling comes from the way surfaces meet, how sound is softened, and how light settles across materials that were chosen to age well."
+    },
+    {
+     "tag": "h3",
+     "text": "Texture is part of the atmosphere"
+    },
+    {
+     "tag": "p",
+     "text": "A polished stone floor, a wool rug, a timber wall, and a linen curtain all behave differently. They reflect, absorb, warm, or diffuse what moves through a room. These differences are easy to overlook when materials are selected as isolated samples, but they become unmistakable when the room is lived in."
+    },
+    {
+     "tag": "p",
+     "text": "This is why we study materials together rather than one at a time. A surface can be beautiful on its own and still create too much echo when repeated across a large space. A darker finish might seem heavy in a small sample, then become exactly what a bright room needs once daylight begins to move through it."
+    },
+    {
+     "tag": "h3",
+     "text": "The value of a softer edge"
+    },
+    {
+     "tag": "p",
+     "text": "Softness in an interior does not always mean plushness. Sometimes it is the quiet irregularity of a hand-finished plaster wall, the way oak catches a shadow, or the slight give of a fabric under your hand. These details stop a room from feeling overly resolved. They make it feel available to real life."
+    },
+    {
+     "tag": "p",
+     "text": "We are drawn to materials that reveal their character slowly. A stone that gains a patina, timber that deepens in color, and metal that records touch all make a room more personal over time. The space does not remain frozen at the moment of completion; it keeps a memory of the people who use it."
+    },
+    {
+     "tag": "h3",
+     "text": "Quiet is designed, not empty"
+    },
+    {
+     "tag": "p",
+     "text": "A quiet room is not an undecorated room. It is a room where the visual and acoustic decisions support one another instead of competing for attention. When materials are allowed to carry the atmosphere, fewer objects need to work so hard. The result is not minimalism for its own sake, but a space with enough restraint to let everyday life come forward."
+    },
+    {
+     "tag": "p",
+     "text": "The best materials do more than finish a surface. They shape the pace of a room, the way a morning begins, and the way a person feels after spending time there. That is the kind of quiet we look for — not silence, but ease."
+    }
+   ],
+   "cardSize": [
+    1280,
+    1920
+   ]
+  },
+  {
+   "slug": "light-is-a-material-too",
+   "title": "Light Is a Material, Too",
+   "description": "Light does more than reveal an interior. It gives rooms their rhythm, depth, and emotional character throughout the day.",
+   "date": "Aug 24, 2026",
+   "time": "7 min read",
+   "category": "Light & Space",
+   "card": "/img/wofYQSnXTfXYFIBu4MFb3tKCTYg.jpg",
+   "image": "/img/GglJhvovUsJdIrIJFqu5ucMbs.jpg",
+   "body": [
+    {
+     "tag": "p",
+     "text": "It is easy to think of light as something added to a room at the end — a technical layer that makes the furniture visible after the design is complete. In practice, light is one of the first materials we consider. It changes the scale of a space, the temperature of a color, and the way a person moves through the day."
+    },
+    {
+     "tag": "h3",
+     "text": "A room has more than one daylight"
+    },
+    {
+     "tag": "p",
+     "text": "Morning light is directional and often cool. Afternoon light travels deeper and begins to warm. In the evening, the same room depends on smaller, more deliberate sources: a lamp beside a chair, a glow beneath a cabinet, or a pendant that gathers people around a table. Each condition asks the interior to behave differently."
+    },
+    {
+     "tag": "p",
+     "text": "When we study a space, we try to understand these changes rather than designing for a single perfect moment. A color that looks balanced at noon may become flat after sunset. A beautiful view can disappear when glare is left untreated. Good interiors are prepared for the whole day, not just the photograph."
+    },
+    {
+     "tag": "h3",
+     "text": "Shadow gives a room its depth"
+    },
+    {
+     "tag": "p",
+     "text": "Brightness is not the same as comfort. A room with light coming from every direction can feel exposed and strangely shallow. Shadows create the pauses that allow the eye to rest. They give a doorway weight, make a wall feel closer, and help a small pool of light become meaningful."
+    },
+    {
+     "tag": "p",
+     "text": "This is why we prefer layered lighting to a single uniform wash. Different sources give people control over the mood of a room without requiring the room itself to change. A kitchen can be bright while it is being used, then soften around the edges when the work is done."
+    },
+    {
+     "tag": "h3",
+     "text": "Designing for the hours between"
+    },
+    {
+     "tag": "p",
+     "text": "The most memorable interiors often belong to the hours between clear states: just before sunrise, when a room is blue and quiet; late afternoon, when the floor holds a long band of gold; or the moment after dinner, when only a few lights remain on. These are not secondary conditions. They are often when a home feels most like itself."
+    },
+    {
+     "tag": "p",
+     "text": "Light becomes part of the architecture when it is given somewhere to land. It catches a textured wall, slips beneath a shelf, or frames a view without announcing itself. The goal is not to make every corner visible. It is to give each part of the room the right amount of presence for the life happening there."
+    }
+   ],
+   "cardSize": [
+    800,
+    800
+   ]
+  },
+  {
+   "slug": "why-the-best-interiors-start-outside-the-building",
+   "title": "Why the Best Interiors Start Outside the Building",
+   "description": "Great interior design starts before you're inside. Discover how site analysis shapes light, layout, and comfort at Solum.",
+   "date": "Aug 21, 2026",
+   "time": "7 min read",
+   "category": "Insights",
+   "card": "/img/32k7F8TW1LSpICwpub7Zk5Y.jpg",
+   "image": "/img/4F007P4ix3pZJwU7muyYtow7Rvo.jpg",
+   "body": [
+    {
+     "tag": "p",
+     "text": "When people think about interior design, they usually picture the inside of a room — the furniture, the finishes, the color of the walls. But at Solum, some of our most important design decisions happen before we ever step inside."
+    },
+    {
+     "tag": "h3",
+     "text": "The site comes first"
+    },
+    {
+     "tag": "p",
+     "text": "Every building sits somewhere specific — facing a certain direction, catching light at a certain angle, surrounded by certain sounds, views, and weather patterns. Ignore these details and even a beautifully furnished room can feel flat or uncomfortable. A living room with the \"wrong\" orientation might look stunning in photos but feel cold and dim for half the year. A bedroom that seems peaceful on paper might sit directly above a busy street."
+    },
+    {
+     "tag": "p",
+     "text": "This is why our process always starts with site analysis, long before any interior concepts are drawn. We study how light moves through a space across the day and across seasons, where sound travels, what views are worth framing and which should be softened or hidden. These aren't just architectural concerns — they shape every interior decision that follows, from where we place a reading chair to how we choose glazing and window treatments."
+    },
+    {
+     "tag": "h3",
+     "text": "Interiors as a response, not a decoration"
+    },
+    {
+     "tag": "p",
+     "text": "A space that's designed with its site tends to need less decoration to feel right. When a room is oriented to catch morning light where you'll actually use it — a kitchen, a breakfast nook — it already feels warm and alive before a single piece of furniture is chosen. When a living space is positioned to frame a specific view rather than an awkward one, the room does some of the emotional work on its own."
+    },
+    {
+     "tag": "p",
+     "text": "This is the difference between decorating a room and designing a space. Decoration adds surface-level polish. Design responds to the conditions already present — light, orientation, sound, movement — and builds the interior experience from there. It's slower, and it asks more questions upfront, but it produces spaces that feel effortless rather than styled."
+    },
+    {
+     "tag": "p",
+     "text": "The next time a room feels \"off\" despite good furniture and a nice color palette, it's worth asking: was this space designed around its site, or was it just decorated inside four walls? The answer is often the real explanation."
+    }
+   ],
+   "cardSize": [
+    800,
+    1067
+   ]
+  },
+  {
+   "slug": "the-architecture-of-everyday-rituals",
+   "title": "The Architecture of Everyday Rituals",
+   "description": "The most meaningful interiors are shaped around the small routines that give a day its texture, from the first coffee to the last light.",
+   "date": "Aug 12, 2026",
+   "time": "7 min read",
+   "category": "Everyday Living",
+   "card": "/img/nsP4Gaw2cqlMeUUYvpM07tJf1iY.jpg",
+   "image": "/img/jKRFicZoM6QJraLW9BAr3LfnsRQ.jpg",
+   "body": [
+    {
+     "tag": "p",
+     "text": "A home is experienced through repetition. The hand reaching for a light switch, the few steps from the bed to the window, the place where keys are dropped at the end of the day — these movements happen so often that they become almost invisible. Yet they are where interior design becomes most personal."
+    },
+    {
+     "tag": "h3",
+     "text": "Start with what happens every day"
+    },
+    {
+     "tag": "p",
+     "text": "Before choosing finishes or furniture, we try to understand the ordinary patterns of a home. Where does the morning begin? Does someone read in the kitchen, work at the dining table, or prefer a quiet corner away from the main rooms? These questions are not background information. They are the beginning of the plan."
+    },
+    {
+     "tag": "p",
+     "text": "A beautiful room can still be wrong if it asks people to behave differently from the way they naturally live. A coat rack placed too far from the entrance will be ignored. A kitchen island with no comfortable place to sit will become a barrier. Small frustrations accumulate quickly when the design is based on an imagined life."
+    },
+    {
+     "tag": "h3",
+     "text": "Good details remove friction"
+    },
+    {
+     "tag": "p",
+     "text": "The most successful details often announce themselves through ease rather than novelty. A drawer opens exactly where it should. A bedside light can be reached without leaving the bed. A shelf is deep enough for the books that actually belong there. These decisions may not appear dramatic, but they change the character of a day."
+    },
+    {
+     "tag": "p",
+     "text": "We are interested in the point where function becomes feeling. A bench by the door can make arriving home feel calmer. A window seat can turn a view into a daily pause. When a practical decision also supports an emotional one, the room begins to feel quietly intelligent."
+    },
+    {
+     "tag": "h3",
+     "text": "Design leaves space for change"
+    },
+    {
+     "tag": "p",
+     "text": "Rituals are not fixed forever. A family grows, work changes, and the way a room is used shifts with the seasons. For that reason, we do not try to choreograph every moment. We create a strong framework with enough flexibility for new habits to find their place."
+    },
+    {
+     "tag": "p",
+     "text": "The measure of an interior is not how perfectly it performs on the first day. It is whether it becomes more useful and more familiar with time. When design supports the life already there, the room does not need to demand attention. It simply makes the day feel a little more considered."
+    }
+   ],
+   "cardSize": [
+    1280,
+    858
+   ]
+  },
+  {
+   "slug": "why-good-spaces-leave-room-to-breathe",
+   "title": "Why Good Spaces Leave Room to Breathe",
+   "description": "Restraint is not the absence of ideas. It is the discipline of leaving enough space for a room to feel generous, useful, and alive.",
+   "date": "Aug 5, 2026",
+   "time": "6 min read",
+   "category": "Light & Space",
+   "card": "/img/aIXnSa6ZCpmuY945tiDBqQfRB6I.jpg",
+   "image": "/img/pIGWQSASQACqRPVfrqL86EUuRhU.jpg",
+   "body": [
+    {
+     "tag": "p",
+     "text": "A room can contain everything it needs and still feel crowded. The problem is not always the amount of furniture. More often, it is the lack of pauses between things — the narrow passage beside a chair, the crowded wall above a console, or the object that has nowhere to rest without interrupting the room around it."
+    },
+    {
+     "tag": "h3",
+     "text": "Space is an active decision"
+    },
+    {
+     "tag": "p",
+     "text": "Leaving an area open can feel unfinished when you are looking at a plan or a material board. Once the room is built, that same openness can become its most generous quality. It gives movement a natural path, lets light travel further, and allows a single object to be noticed without having to compete."
+    },
+    {
+     "tag": "p",
+     "text": "We think about empty space in practical terms first. How does someone enter the room? Where do they put down a bag? Can two people pass each other without turning sideways? These simple questions often reveal more than a long conversation about style. Comfort begins with the body."
+    },
+    {
+     "tag": "h3",
+     "text": "Editing creates character"
+    },
+    {
+     "tag": "p",
+     "text": "A restrained interior is not neutral. It can be warm, expressive, and deeply specific. The character comes from what remains after the unnecessary has been removed: a particular grain of timber, an old photograph, a chair with the right height, or a view that was given enough space to matter."
+    },
+    {
+     "tag": "p",
+     "text": "The hardest part is usually not finding beautiful things. It is deciding which beautiful things belong together. A room becomes coherent when each choice supports the next one, and when no single element asks to be the entire story."
+    },
+    {
+     "tag": "h3",
+     "text": "Generosity is felt in the gaps"
+    },
+    {
+     "tag": "p",
+     "text": "The best homes do not feel like collections of finished scenes. They feel like places where life can continue to happen. There is a surface for a book, a corner that catches the late sun, and enough room around the dining table for the conversation to stretch beyond the meal."
+    },
+    {
+     "tag": "p",
+     "text": "That kind of generosity is designed through proportion and patience. It comes from understanding that a room does not need to be filled to feel complete. Sometimes the most considered decision is the one that leaves something open."
+    }
+   ],
+   "cardSize": [
+    1280,
+    1706
+   ]
+  },
+  {
+   "slug": "designing-for-things-to-age-well",
+   "title": "Designing for Things to Age Well",
+   "description": "A lasting interior is not one that stays untouched. It is one that becomes more meaningful as materials, objects, and memories gather over time.",
+   "date": "Aug 1, 2026",
+   "time": "7 min read",
+   "category": "Materials",
+   "card": "/img/uCLIR3nERizhSY9Viqm4XxqGSc.jpg",
+   "image": "/img/fva9pzRMihaw4a51MC1SLoWQUc.jpg",
+   "body": [
+    {
+     "tag": "p",
+     "text": "There is a difference between a room that looks new and a room that feels lasting. Newness depends on condition. Lasting quality depends on whether the materials, proportions, and choices can remain convincing after the first impression has passed."
+    },
+    {
+     "tag": "h3",
+     "text": "Perfection is a short-term idea"
+    },
+    {
+     "tag": "p",
+     "text": "A surface without a mark can be beautiful, but it can also make people hesitant to use the room. When every object feels precious, everyday life becomes something to protect the interior from. We prefer materials that can receive wear without losing their dignity."
+    },
+    {
+     "tag": "p",
+     "text": "Timber darkens. Stone records a spill. Brass softens at the places a hand touches most often. These changes are not failures of the design. They are evidence that the room is participating in the life around it. The question is not whether a material will change, but whether it will change well."
+    },
+    {
+     "tag": "h3",
+     "text": "Choose for the second photograph"
+    },
+    {
+     "tag": "p",
+     "text": "The first photograph of a completed interior is useful, but it captures only one moment. We also think about the second photograph — the one taken years later, when the furniture has shifted, the shelves are full, and the materials have developed their own history. Will the room still have a clear point of view then?"
+    },
+    {
+     "tag": "p",
+     "text": "That kind of longevity usually comes from proportion rather than trend. A well-made door, a generous threshold, or a window placed at the right height can continue to feel right even as colors and objects change around it. The quiet decisions have the longest life."
+    },
+    {
+     "tag": "h3",
+     "text": "Make room for memory"
+    },
+    {
+     "tag": "p",
+     "text": "An interior becomes personal through accumulation. A photograph brought back from a trip, a chair inherited from a parent, or a stack of books that keeps moving from one room to another can give a space more depth than a perfectly coordinated set of objects."
+    },
+    {
+     "tag": "p",
+     "text": "Our role is not to prevent this accumulation. It is to create enough clarity for it to be seen. A lasting home is not a finished composition; it is a structure that can hold memory without becoming overwhelmed by it. The best design leaves room for the people who will continue it."
+    }
+   ],
+   "cardSize": [
+    800,
+    800
+   ]
+  }
+ ],
+ "legal": {
+  "terms": {
+   "title": "Terms & Conditions",
+   "body": [
+    {
+     "tag": "p",
+     "text": "Welcome to the Solum website. These Terms and Conditions (\"Terms\") govern your use of our website located at [website URL] (the \"Site\"). By accessing or using the Site, you agree to be bound by these Terms. If you do not agree, please do not use the Site.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "1. Use of the Site",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "You agree to use the Site only for lawful purposes and in a way that does not infringe the rights of, or restrict or inhibit the use of, the Site by any third party. You may not use the Site to transmit harmful, offensive, or unlawful content.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "2. Intellectual Property",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "All content on this Site — including but not limited to text, images, project photography, logos, graphics, and design work — is the property of Solum or its licensors and is protected by copyright and other intellectual property laws. You may not reproduce, distribute, modify, or use any content from this Site without our prior written consent.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "3. Portfolio & Project Content",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "Project images, descriptions, and case studies displayed on this Site are shared for portfolio purposes. Where applicable, client names and project details are shared with permission. If you believe any content has been shared in error, please contact us at [email address].",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "4. No Professional Advice",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "Content on this Site, including articles, guides, and general information, is provided for informational purposes only and does not constitute professional architectural, design, or legal advice. Any project-specific guidance is only provided through a formal engagement with Solum.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "5. Enquiries & Consultations",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "Submitting a contact form, consultation request, or newsletter signup does not create a client relationship or contractual obligation between you and Solum. A formal engagement begins only upon signing a separate written agreement or contract for services.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "6. Limitation of Liability",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "To the fullest extent permitted by law, Solum shall not be liable for any indirect, incidental, or consequential damages arising from your use of, or inability to use, this Site. Nothing in these Terms limits our liability for matters that cannot be excluded under applicable law, including liability for death or personal injury caused by negligence.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "7. Third-Party Links",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "This Site may contain links to third-party websites. We are not responsible for the content, accuracy, or practices of any linked third-party sites.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "8. Changes to the Site and Terms",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "We reserve the right to modify or discontinue the Site, in whole or in part, at any time without notice. We may also update these Terms periodically; continued use of the Site after changes constitutes acceptance of the revised Terms.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "9. Governing Law",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "These Terms are governed by and construed in accordance with the laws of England and Wales. Any disputes arising from these Terms or use of the Site shall be subject to the exclusive jurisdiction of the courts of England and Wales.",
+     "strong": false
+    }
+   ]
+  },
+  "privacy": {
+   "title": "Privacy Policy",
+   "body": [
+    {
+     "tag": "p",
+     "text": "Solum (\"we,\" \"us,\" \"our\") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your personal information when you visit our website or engage our services.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "1. Information We Collect",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "We may collect the following types of information:",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Contact information you provide via our contact forms or consultation requests (name, email address, phone number, project details)",
+     "strong": false,
+     "lead": "Contact information"
+    },
+    {
+     "tag": "li",
+     "text": "Newsletter signup information (email address)",
+     "strong": false,
+     "lead": "Newsletter signup information"
+    },
+    {
+     "tag": "li",
+     "text": "Usage data collected automatically through cookies and analytics tools (IP address, browser type, pages visited, time spent on site)",
+     "strong": false,
+     "lead": "Usage data"
+    },
+    {
+     "tag": "p",
+     "text": "2. How We Use Your Information",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "We use the information we collect to:",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Respond to inquiries and consultation requests",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Provide project proposals and communicate about ongoing work",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Send newsletter updates, if you've opted in",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Improve our website and understand how visitors use it",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Comply with legal obligations",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "3. Legal Basis for Processing (UK/EU Visitors)",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "Where applicable under UK GDPR, we process your data based on:",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Your consent (e.g., newsletter signups)",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Our legitimate interest in responding to inquiries and improving our services",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Contractual necessity, where you've engaged us for a project",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "4. Sharing Your Information",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "We do not sell your personal information. We may share data with:",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Third-party service providers who help us operate our website (e.g., hosting, email, analytics)",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Contractors or partners directly involved in a project you've engaged us for",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Authorities, if required by law",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "5. Cookies",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "Our website may use cookies to improve functionality and analyze site traffic. You can control cookie preferences through your browser settings. [Add a cookie banner/consent tool if targeting UK/EU visitors — required under UK PECR/GDPR.]",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "6. Data Retention",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "We retain personal information only as long as necessary to fulfill the purposes outlined in this policy, or as required by law.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "7. Your Rights",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "If you are located in the UK/EU, you have the right to:",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Access the personal data we hold about you",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Request correction or deletion of your data",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Withdraw consent at any time",
+     "strong": false
+    },
+    {
+     "tag": "li",
+     "text": "Lodge a complaint with the Information Commissioner's Office (ICO)",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "To exercise these rights, contact us at [email address].",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "8. Data Security",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "We take reasonable technical and organizational measures to protect your personal information from unauthorized access, loss, or misuse.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "9. Third-Party Links",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "Our website may contain links to third-party sites. We are not responsible for the privacy practices of those sites.",
+     "strong": false
+    },
+    {
+     "tag": "p",
+     "text": "10. Changes to This Policy",
+     "strong": true
+    },
+    {
+     "tag": "p",
+     "text": "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated \"Last updated\" date.",
+     "strong": false
+    }
+   ]
+  }
+ }
+}
